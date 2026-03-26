@@ -1,0 +1,20 @@
+[
+  {
+    "id": "coqui-scout",
+    "name": "Coqui Scout",
+    "baseHp": 21,
+    "baseAttack": 13,
+    "baseDefense": 10,
+    "baseSpeed": 14,
+    "learnset": ["echo-peep", "lily-kick"]
+  },
+  {
+    "id": "cemi-spark",
+    "name": "Cemi Spark",
+    "baseHp": 20,
+    "baseAttack": 15,
+    "baseDefense": 9,
+    "baseSpeed": 12,
+    "learnset": ["sun-flare", "shell-guard"]
+  }
+]
