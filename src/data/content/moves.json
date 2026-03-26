@@ -1,0 +1,16 @@
+[
+  {
+    "id": "echo-peep",
+    "name": "Echo Peep",
+    "power": 8,
+    "accuracy": 100,
+    "category": "special"
+  },
+  {
+    "id": "lily-kick",
+    "name": "Lily Kick",
+    "power": 11,
+    "accuracy": 95,
+    "category": "physical"
+  }
+]

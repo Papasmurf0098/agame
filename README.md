@@ -1,15 +1,36 @@
 # POKEMON BORICUA
 
-Clean-room, original monster-RPG repo seed for a **Phase 1 vertical slice**.
+Clean-room, original monster-RPG repo for a **Phase 1 vertical slice** with Taino-inspired influences.
 
-## Included in this seed
-- Codex repo guidance in `AGENTS.md`
-- merged Phase 1 design spec in `PHASE1_BLUEPRINT.md`
-- planning, architecture, legal, reference, and schema docs under `docs/`
-- canonical folder skeleton for Phase 1 work
+## Stack
+- TypeScript
+- Phaser 3
+- Vite
+- Vitest
+- ESLint + Prettier
+- Zod
 
-## Immediate next step
-Open this repo in Codex and begin with **Milestone 1 - repo scaffolding** from `docs/PLANS.md`.
+## Quickstart
+```bash
+npm config set registry=https://registry.npmjs.org/
+npm install
+npm run dev
+```
+
+## Validation
+```bash
+npm run lint
+npm run test
+npm run build
+```
+
+## Cloudflare Pages (Static)
+1. Push this repository to GitHub.
+2. In Cloudflare Dashboard, create a new **Pages** project and connect the GitHub repo.
+3. Build settings:
+   - Build command: `npm run build`
+   - Build output directory: `dist`
+4. Deploy. Vite base is configured for static hosting.
 
 ## Read order
 1. `AGENTS.md`
